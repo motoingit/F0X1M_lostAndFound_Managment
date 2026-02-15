@@ -1,0 +1,13 @@
+# Obvious
+.git/
+
+# virtual env & Modules library
+.env/
+__pycache__/
+
+# Flask instance folder (DBs, logs, uploads)
+instance/
+
+# # Personal / local folders
+# .myNotes/
+# zOPENME/
